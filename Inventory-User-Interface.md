@@ -21,15 +21,15 @@ This creates a nine by six inventory with "Inventory Title" as title. The invent
 
 If you want to set the inventory title after the call to super. So that you can, for example, load the title from a configuration. You can do the following:
 ```java
-    public ExampleInterface() {
-        super("No Title", InventorySize.SIX_ROWS);
+public ExampleInterface() {
+    super("No Title", InventorySize.SIX_ROWS);
         
-        String title = "Inventory Title";
+    String title = "Inventory Title";
         
-        setTitle(title);
+    setTitle(title);
         
-        reload();
-    }
+    reload();
+}
 ```
 
 To open this inventory you can do:
@@ -45,18 +45,18 @@ You can use the methods of [InventoryCanvas](http://f.tabuu.nl/spigot/tabuucore/
 
 Here is an example of an inventory with an alternating border:
 ```java
-    @Override
-    protected void draw() {
-        ItemStack 
-                border1 = new ItemStack(Material.ORANGE_STAINED_GLASS_PANE),
-                border2 = new ItemStack(Material.PURPLE_STAINED_GLASS_PANE);
+@Override
+protected void draw() {
+    ItemStack 
+            border1 = new ItemStack(Material.ORANGE_STAINED_GLASS_PANE),
+            border2 = new ItemStack(Material.PURPLE_STAINED_GLASS_PANE);
 
-        IBrush brush = new CheckerBrush(border1, border2);
+    IBrush brush = new CheckerBrush(border1, border2);
         
-        setBrush(brush);
+    setBrush(brush);
         
-        drawRectangle(new Vector2f(0, 0), new Vector2f(8, 5));
-    }
+    drawRectangle(new Vector2f(0, 0), new Vector2f(8, 5));
+}
 ```
 
 This will result in the following inventory:
