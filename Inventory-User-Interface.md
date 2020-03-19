@@ -63,7 +63,7 @@ This will result in the following inventory:
 
 ![](https://i.imgur.com/bVa4Ch3.png)
 
-With the onClick and onClickUI methods you can listen to clicks in the inventory. But you will see that using the chapter bellow will give a much cleaner alternative.
+With the onClick and onClickUI methods you can listen to clicks in the inventory. But you will see that the chapter bellow will give a much cleaner alternative.
 
 
 ## InventoryFormUI
