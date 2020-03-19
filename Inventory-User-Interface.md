@@ -73,6 +73,8 @@ To create these Elements you will need to create a [Style](http://f.tabuu.nl/spi
 
 Most Elements have an optional consumer, here you can define what should happen when a user interacts with the Element.
 
+_NOTE: The super.draw() which is called at the end of the function will actually draw all elements._
+
 Bellow is the example inventory from before, but you can now put an item in the middle of the inventory and rename it with a button:
 ```java
 public class ExampleInterface extends InventoryFormUI {
