@@ -25,7 +25,7 @@ YamlConfiguration has the all methods of the Spigot/Bukkit variant, but with add
 Here is an example of one of the more advanced methods:
 ```java
 Map<OfflinePlayer, Location> locations;
-locations = config.getMap(OfflinePlayer.class, Location.class, Serializer.OFFLINE_PLAYER, Serializer.LOCATION, "PlayerLocations");
+locations = config.getMap("PlayerLocations", Serializer.OFFLINE_PLAYER, Serializer.LOCATION);
 ```
 This method can create a HashMap from a simple configuration, like the one bellow:
 ```yaml
