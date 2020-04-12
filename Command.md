@@ -1,4 +1,4 @@
-# Commands
+# Command
 This wiki page is all about the command features! If you need more information you can also take a look at the [Command package](http://f.tabuu.nl/spigot/tabuucore/javadoc/nl/tabuu/tabuucore/command/package-summary.html).
 
 
