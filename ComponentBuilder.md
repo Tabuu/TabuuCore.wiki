@@ -53,3 +53,4 @@ ComponentBuilder builder = ComponentBuilder.create()
     .thenText("Let me guess your language!")
     .then(translatable);
 ```
+Some characters (`']'`, `')'`, and `','`) will have to be escaped in order to use them in some locations. You can do so by prefixing them with the `'\'` character.
