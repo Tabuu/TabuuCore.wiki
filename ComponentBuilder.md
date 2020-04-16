@@ -54,3 +54,6 @@ ComponentBuilder builder = ComponentBuilder.create()
     .then(translatable);
 ```
 Some characters (`']'`, `')'`, and `','`) will have to be escaped in order to use them in some locations. You can do so by prefixing them with the `'\'` character.
+
+I wrote a little command that parses a string and sends the result, you can watch that showcase [here](https://youtu.be/JnQzf6I3-4A)!
+
