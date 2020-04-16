@@ -2,7 +2,7 @@
 This wiki page is all about the ComponentBuilder features! The ComponentBuilder  is a replacement for Spigot's ComponentBuilder which, as of writing this draft (14th april 2020) has been marked as 'WIP' for 6+ years.
 
 ## Introduction
-The ComponentBuilder is a tool that allows users to create [Raw JSON text](https://minecraft.gamepedia.com/Raw_JSON_text_format), which can be used in books and chat-messages.
+The ComponentBuilder is a tool that allows users to create [Raw JSON text](https://minecraft.gamepedia.com/Raw_JSON_text_format) in the form of [BaseComponents](https://www.spigotmc.org/wiki/the-chat-component-api/), which can be used in books and chat-messages.
 
 ## Building
 This is an example of how you can chain functions to create a chat message.
