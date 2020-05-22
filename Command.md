@@ -167,3 +167,46 @@ public class ExampleCommand extends Command {
     }
 }
 ```
+
+
+
+# Command Arguments
+A quick way to create command is to make use of the command register annotations. This system works similar to the event listener system in Spigot/Bukkit.
+
+Here is an example of a valid class containing 4 commands, of which one is a sub-command.
+```java
+public class ExampleCommands implements ICommandListener {
+
+    @CommandExecutor(
+            command = "example1",
+            argumentSequence = { ArgumentType.STRING, ArgumentType.INTEGER },
+            parameter = ArgumentType.PLAYER,
+            children = @ChildCommand(label = "sub", method = "exampleSub")
+    )
+    private CommandResult example(CommandSender sender, List<Optional<?>> arguments) {
+        return CommandResult.SUCCESS;
+    }
+
+    @CommandExecutor(command = "example1 sub")
+    private CommandResult exampleSub(CommandSender sender, List<Optional<?>> arguments) {
+        return CommandResult.SUCCESS;
+    }
+
+    @CommandExecutor(command = "example2")
+    private CommandResult exampleRequiresPlayer(Player sender, List<Optional<?>> arguments) {
+        return CommandResult.SUCCESS;
+    }
+
+    @CommandExecutor(
+            command = "example3",
+            argumentSequence = { ArgumentType.STRING, ArgumentType.INTEGER }
+    )
+    private CommandResult exampleRequiresAllArguments(CommandSender sender, List<?> arguments) {
+        String string = (String) arguments.get(0);
+        int integer = (Integer) arguments.get(1);
+
+        return CommandResult.SUCCESS;
+    }
+}
+```
+
