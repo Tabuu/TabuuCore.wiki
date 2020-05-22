@@ -210,3 +210,13 @@ public class ExampleCommands implements ICommandListener {
 }
 ```
 
+You can register these listeners by registering them to the command register like so:
+```java
+TabuuCore.getInstance().getCommandRegister().registerExecutors(commandlistener, plugin);
+```
+
+Or, if your plugin extends from TabuuCorePlugin:
+```java
+TabuuCorePlugin#registerExecutors(commandlistener);
+```
+
