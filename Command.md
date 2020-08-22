@@ -210,7 +210,7 @@ public class ExampleCommands implements ICommandListener {
 }
 ```
 It is also possible to add TabSuggesters to these commands by creating TabSuggest methods:
-```
+```java
 @CommandExecutor(
     command = "give",
     argumentSequence = ArgumentType.STRING,
