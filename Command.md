@@ -228,9 +228,9 @@ public List<String> materialSuggest(CommandSender sender, List<String> arguments
     return Arrays.stream(XMaterial.values()).map(Enum::name).collect(Collectors.toList());
 }
 ```
-The arguments are the completed arguments typed by the command sender (in string format).
-The partial is the partial string the command sender is typing.
-The suggestions is a list of suggestions done by TabuuCore (like player names/uuids when requesting a player argument).
+* The arguments are the completed arguments typed by the command sender (in string format).
+* The partial is the partial string the command sender is typing.
+* The suggestions is a list of suggestions done by TabuuCore (like player names/uuids when requesting a player argument).
 
 You can register these listeners by registering them to the command register like so:
 ```java
