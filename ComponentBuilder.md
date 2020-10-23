@@ -31,7 +31,7 @@ book.setItemMeta(meta);
 ## Parsing
 You can use the static `ComponentBuilder#parse` to parse a string into a ComponentBuilder. This allows you to create hover-able and clickable text from a single string.
 
-The following string `[Hover me!](show_text,That tickles!)(open_url,https://tabuu.nl)` would be translated to:
+The following string `[Hover me!](show_text=That tickles!,open_url=https://tabuu.nl)` would be translated to:
 ```java
 ComponentBuilder builder = ComponentBuilder.create()
     .thenText("Hover me!")
@@ -39,11 +39,9 @@ ComponentBuilder builder = ComponentBuilder.create()
         .setClickEvent(ClickEvent.Action.OPEN_URL, "https://www.tabuu.nl");
 ```
 
-Both the `show_text,` (default='show_text') and `(open_url,https://tabuu.nl)`(default='') are optional.
-
 You can also format translatable text within the a string.
 
-The following string `[Let me guess your language!]({language.name}!)` would translate to:
+The following string `[Let me guess your language!](show_text=\[language.name\]\(translatable=true\)!)` would translate to:
 ```java
 ComponentBuilder translatable = ComponentBuilder.create()
     .thenTranslatable("{language.name}")
@@ -53,7 +51,5 @@ ComponentBuilder builder = ComponentBuilder.create()
     .thenText("Let me guess your language!")
     .then(translatable);
 ```
-Some characters (`']'`, `')'`, and `','`) will have to be escaped in order to use them in some locations. You can do so by prefixing them with the `'\'` character.
-
-I wrote a little command that parses a string and sends the result, you can watch that showcase [here](https://youtu.be/JnQzf6I3-4A)!
+Some characters (`']'`, `'['`, `')'`, `'('`, and `','`) will have to be escaped in order to use them in some locations. You can do so by prefixing them with the `'\'` character. It is also possible to use the `ComponentBuild.escape(String string)` function!
 
