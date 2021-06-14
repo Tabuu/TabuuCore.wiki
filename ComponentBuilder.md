@@ -44,7 +44,7 @@ You can also format translatable text within the a string.
 The following string `[Let me guess your language!](show_text=\[language.name\]\(translatable=true\)!)` would translate to:
 ```java
 ComponentBuilder translatable = ComponentBuilder.create()
-    .thenTranslatable("{language.name}")
+    .thenTranslatable("language.name")
     .thenText("!");
 
 ComponentBuilder builder = ComponentBuilder.create()
