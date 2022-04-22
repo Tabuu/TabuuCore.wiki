@@ -9,7 +9,7 @@ You can now add a new configuration by doing:
 ```java
 getConfigurationManager().addConfiguration("config");
 ```
-This will automatically add the config.yml file from your recourse folder to the ConfigurationManager. This function will also return the created [IConfiguration](http://f.tabuu.nl/spigot/tabuucore/javadoc/nl/tabuu/tabuucore/configuration/IConfiguration.html).
+This will automatically add the config.yml file from your resource folder to the ConfigurationManager. This function will also return the created [IConfiguration](http://f.tabuu.nl/spigot/tabuucore/javadoc/nl/tabuu/tabuucore/configuration/IConfiguration.html).
 
 You can now get the IConfiguration by doing:
 ```
@@ -20,7 +20,7 @@ IConfiguration config = getConfigurationManager().getConfiguration("config");
 ## IConfiguration
 The IConfiguration interface is the abstract interpretation of a configuration file. It is implemented by TabuuCore's version of [YamlConfiguration](http://f.tabuu.nl/spigot/tabuucore/javadoc/nl/tabuu/tabuucore/configuration/file/YamlConfiguration.html), which is also the default configuration type of the ConfigurationManager.
 
-YamlConfiguration has the all methods of the Spigot/Bukkit variant, but with addition of the IConfiguration methods, most of which a self-explanatory.
+YamlConfiguration has the all methods of the Spigot/Bukkit variant, but with addition of the IConfiguration methods, most of which are self-explanatory.
 
 Here is an example of one of the more advanced methods:
 ```java
